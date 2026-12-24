@@ -79,13 +79,24 @@ function ProjectModal({ project, onClose }) {
                     <strong>Technologies:</strong> {project.technologies.join(', ')}
                 </p>
 
-                <h4 className="modal-description-heading">Description:</h4>
+                <h4 className="modal-description-heading">Highlights</h4>
                 <ul className="modal-description-list">
                     {project.description.map((item, index) => (
                         <li key={index}>{item}</li>
                     ))}
                 </ul>
             </div>
+
+            {project.paperLink && (
+            <a
+                href={project.paperLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn modal-view-images-btn"
+            >
+                Read the Paper <FaExternalLinkAlt />
+            </a>
+            )}
 
             {project.projectImagesLink && (
             <a

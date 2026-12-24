@@ -29,6 +29,7 @@ function ContactForm({ classes = {} }) {
           type="text"
           name="name"
           placeholder="Your name"
+          aria-label="Your name"
           value={form.name}
           onChange={handleChange}
           className={inputClass}
@@ -38,6 +39,7 @@ function ContactForm({ classes = {} }) {
           type="email"
           name="email"
           placeholder="Your email"
+          aria-label="Your email"
           value={form.email}
           onChange={handleChange}
           className={inputClass}
@@ -47,13 +49,14 @@ function ContactForm({ classes = {} }) {
       <textarea
         name="message"
         placeholder="What's on your mind?"
+        aria-label="Message"
         rows="5"
         value={form.message}
         onChange={handleChange}
         className={inputClass}
         required
       />
-      <button type="submit" className={buttonClass}>Send Message</button>
+      <button type="submit" className={buttonClass}>Open in Mail App</button>
     </form>
   );
 }

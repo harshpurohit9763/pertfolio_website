@@ -89,3 +89,15 @@
   color: var(--accent);
   font-weight: 500;
 }
+
+.highlights {
+  list-style: disc;
+  margin-top: 0.6rem;
+  padding-left: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.highlights li + li {
+  margin-top: 0.35rem;
+}

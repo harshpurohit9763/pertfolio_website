@@ -1,40 +1,36 @@
 // src/data/about.js
 // Shared by the desktop and mobile About views.
+import { experiences, formatExperienceShort } from './experience';
+
 export const BIO = [
-  "Software Engineer with 3+ years shipping production apps across Android, iOS and Web — Flutter is my primary expertise. I've worked across healthcare, productivity, fintech/news and enterprise products, owning features end-to-end: real-time systems, offline-first workflows, auth, payments, push notifications, and production releases.",
-  "Beyond Flutter and Dart, I work across the stack — Node.js, Python and Go on the backend, PostgreSQL/MySQL/MongoDB/Redis for data, deployed on AWS with Docker, Linux, NGINX and Jenkins CI/CD. Building real products pushed me to think in systems — event-driven architectures, scalability and reliable data sync — not just screens and APIs.",
-  "AI is a core part of my workflow now, for implementation, refactoring and validation, while architecture and product decisions stay mine. I like solving practical engineering problems, and I'm looking to keep growing toward backend and distributed-systems engineering.",
+  `I'm a Flutter Developer with ${formatExperienceShort(experiences)} of experience building production apps for Android, iOS and web from a single codebase. I've shipped healthcare, e-learning, school management and enterprise products, and led teams of up to 5 developers.`,
+  "I work on the parts of Flutter that decide how an app feels: state management with Bloc, Riverpod and GetX, offline-first storage and caching, real-time updates over WebSockets, and smooth rendering. One example is a camera-based heart-rate and SpO₂ monitor that holds 60 FPS by moving the processing onto Dart Isolates.",
+  "I can also build what sits behind the app, with Node.js APIs, Firebase, MongoDB and PostgreSQL, and I've worked in React Native codebases too. I'm looking for a Flutter role where I can own features from UI to store release.",
 ];
 
 export const TECH_CATEGORIES = [
   {
-    label: 'Mobile & Web',
-    items: ['Flutter', 'Dart', 'Android', 'iOS', 'Flutter Web'],
+    label: 'Flutter & Dart',
+    items: ['Flutter', 'Dart', 'Flutter Web', 'Android', 'iOS', 'Dart Isolates', 'Responsive UI', 'Animations'],
   },
   {
-    label: 'Backend',
-    items: ['Node.js', 'Go', 'Python', 'REST APIs', 'WebSockets', 'Socket.IO'],
+    label: 'State Management & Architecture',
+    items: ['Bloc', 'Riverpod', 'GetX', 'Provider', 'Clean Architecture', 'MVVM', 'GetIt', 'GoRouter'],
   },
   {
-    label: 'Databases & Infrastructure',
-    items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Redis', 'AWS', 'Docker', 'Linux', 'NGINX'],
+    label: 'Data & Offline-First',
+    items: ['Drift', 'SQLite', 'Hive', 'Secure Storage', 'Caching', 'Offline-first architecture'],
   },
   {
-    label: 'Engineering & Delivery',
-    items: [
-      'Git', 'Jenkins', 'CI/CD', 'SonarQube', 'Play Store', 'App Store',
-      'Offline-first architecture', 'Real-time systems', 'API integration',
-    ],
+    label: 'APIs, Real-Time & Firebase',
+    items: ['REST APIs', 'Dio', 'WebSockets', 'Socket.IO', 'Firebase Auth', 'Push notifications (FCM)', 'Maps & location'],
   },
   {
-    label: 'Architecture & Systems',
-    items: ['Clean Architecture', 'CQRS', 'Event Sourcing', 'Event-driven systems', 'Distributed-system fundamentals'],
+    label: 'Release & Quality',
+    items: ['Play Store', 'App Store', 'Git', 'CI/CD', 'Jenkins', 'SonarQube', 'Mixpanel'],
   },
   {
-    label: 'AI-Assisted Development',
-    items: [
-      'AI-powered development workflows', 'Code generation', 'Refactoring',
-      'Validation', 'Automation', 'AI-agent development',
-    ],
+    label: 'Also Work With',
+    items: ['React Native', 'Node.js', 'Go', 'Python', 'Spring Boot', 'MongoDB', 'PostgreSQL', 'Redis', 'AWS', 'Docker', 'Computer vision', 'LLM integration'],
   },
 ];

@@ -85,7 +85,7 @@ function Navbar({ scrollToSection, refs }) {
             scrollToSection(refs.profileRef);
           }}
         >
-          <span className="navbar-logo-mark">/</span>harsh.dev
+          <span className="navbar-logo-mark">/</span>harsh
         </a>
         <ul className="nav-menu">
           {sections.map(({ id, label, ref }, index) => (
@@ -107,9 +107,10 @@ function Navbar({ scrollToSection, refs }) {
         </ul>
         <a
           href="https://drive.google.com/file/d/1dtLc8iAT_-V8_8rsA3TIQC0n_t5PovPS/view?usp=sharing"
-          download="Harsh_Purohit_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
           className="nav-download-btn"
-          aria-label="Download Resume"
+          aria-label="View resume"
         >
           <FaFilePdf />
           <span>Resume</span>

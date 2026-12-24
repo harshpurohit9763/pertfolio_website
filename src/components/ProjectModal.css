@@ -190,3 +190,6 @@
 
 /* No mobile breakpoint here on purpose — below 768px App.js renders
    ProjectModalMobile instead (see src/components/mobile). */
+.modal-view-images-btn + .modal-view-images-btn {
+  margin-left: 0.75rem;
+}

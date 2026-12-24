@@ -9,14 +9,13 @@ function Contact() {
       <span className="section-eyebrow">Get In Touch</span>
       <div className="contact-text-header">
         <h2 className="section-title">
-          Inherited Will, the Destiny of the Age,
-          <br />
-          <span className="gradient-text">and the Dreams of its People.</span>
+          Hiring, or have something to build? <span className="gradient-text">Let's talk.</span>
         </h2>
-        <p className="quote-subtitle">
-          "As long as people continue to pursue the meaning of Freedom, these things will never cease to be!"
+        <p className="contact-lead">
+          I'm open to Flutter developer roles. Email me at{' '}
+          <a href="mailto:Harshpurohit1706@gmail.com">Harshpurohit1706@gmail.com</a>, or write
+          below and it will open in your mail app.
         </p>
-        <span className="quote-attribution mono">— Gol D. Roger</span>
       </div>
 
       <ContactForm />

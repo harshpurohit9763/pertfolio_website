@@ -9,13 +9,13 @@ function ContactMobile() {
       <span className={styles.eyebrow}>Get In Touch</span>
       <div className={styles.header}>
         <h2 className={styles.title}>
-          Inherited Will, the Destiny of the Age,{' '}
-          <span className={styles.accent}>and the Dreams of its People.</span>
+          Hiring, or have something to build? <span className={styles.accent}>Let's talk.</span>
         </h2>
-        <p className={styles.quote}>
-          "As long as people continue to pursue the meaning of Freedom, these things will never cease to be!"
+        <p className={styles.lead}>
+          I'm open to Flutter developer roles. Email me at{' '}
+          <a href="mailto:Harshpurohit1706@gmail.com">Harshpurohit1706@gmail.com</a>, or write
+          below and it will open in your mail app.
         </p>
-        <span className={styles.attribution}>— Gol D. Roger</span>
       </div>
 
       <ContactForm

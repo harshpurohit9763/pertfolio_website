@@ -2,9 +2,9 @@
 // Desktop-only view — App.js renders ProfileMobile below the mobile breakpoint instead.
 import React from 'react';
 import { FaArrowDown } from 'react-icons/fa';
-import profileImage from '../assets/profile.png';
+import profileImage from '../assets/profile.webp';
 import './Profile.css';
-import { BUILD_ITEMS } from '../data/profile';
+import { BUILD_ITEMS, HERO_BIO } from '../data/profile';
 import useTypewriter from '../hooks/useTypewriter';
 
 function Profile() {
@@ -26,14 +26,13 @@ function Profile() {
         </h1>
 
         <p className="profile-bio">
-          Associate Software Developer with experience in Flutter, Node.js, and GoLang,
-          specializing in building and deploying full-stack mobile and web solutions.
+          {HERO_BIO}
         </p>
       </div>
 
       <div className="profile-portrait">
         <div className="profile-portrait-frame">
-          <img src={profileImage} alt="Harsh Purohit" className="profile-image" />
+          <img src={profileImage} alt="Harsh Purohit" width="720" height="893" className="profile-image" />
         </div>
       </div>
 

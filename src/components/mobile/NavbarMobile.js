@@ -102,7 +102,7 @@ function NavbarMobile({ scrollToSection, refs }) {
             scrollToSection(refs.profileRef);
           }}
         >
-          <span className={styles.logoMark}>/</span>harsh.dev
+          <span className={styles.logoMark}>/</span>harsh
         </a>
 
         <button
@@ -138,11 +138,12 @@ function NavbarMobile({ scrollToSection, refs }) {
         </ul>
         <a
           href="https://drive.google.com/file/d/1dtLc8iAT_-V8_8rsA3TIQC0n_t5PovPS/view?usp=sharing"
-          download="Harsh_Purohit_Resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
           className={styles.resumeBtn}
         >
           <FaFilePdf />
-          <span>Download Resume</span>
+          <span>View Resume</span>
         </a>
       </div>
 

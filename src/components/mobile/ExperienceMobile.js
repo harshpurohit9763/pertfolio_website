@@ -22,6 +22,13 @@ function ExperienceMobile() {
             <span className={styles.duration}>{exp.duration}</span>
             <h3 className={styles.company}>{exp.company}</h3>
             <p className={styles.role}>{exp.role}</p>
+            {exp.highlights && (
+              <ul className={styles.highlights}>
+                {exp.highlights.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            )}
           </div>
         ))}
       </div>

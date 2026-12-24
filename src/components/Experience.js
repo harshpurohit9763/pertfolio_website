@@ -27,6 +27,13 @@ function Experience() {
             <div className="experience-role-block">
               <h3>{exp.company}</h3>
               <p className="experience-role">{exp.role}</p>
+              {exp.highlights && (
+                <ul className="experience-highlights">
+                  {exp.highlights.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              )}
             </div>
           </div>
         ))}

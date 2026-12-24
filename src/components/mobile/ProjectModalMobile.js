@@ -51,12 +51,18 @@ function ProjectModalMobile({ project, onClose }) {
             <strong>Technologies:</strong> {project.technologies.join(', ')}
           </p>
 
-          <h4 className={styles.descHeading}>Description:</h4>
+          <h4 className={styles.descHeading}>Highlights</h4>
           <ul className={styles.descList}>
             {project.description.map((item, index) => (
               <li key={index}>{item}</li>
             ))}
           </ul>
+
+          {project.paperLink && (
+            <a href={project.paperLink} target="_blank" rel="noopener noreferrer" className={styles.viewImagesBtn}>
+              Read the Paper <FaExternalLinkAlt />
+            </a>
+          )}
 
           {project.projectImagesLink && (
             <a

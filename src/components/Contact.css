@@ -13,27 +13,15 @@
   line-height: 1.35;
 }
 
-.quote-subtitle {
-  position: relative;
-  font-style: italic;
-  font-size: 1.15rem;
+.contact-lead {
   color: var(--text-secondary);
   line-height: 1.6;
-  padding-left: 1.5rem;
-  border-left: 2px solid var(--accent);
-  margin-bottom: 1rem;
 }
 
-.quote-attribution {
-  display: block;
-  font-style: normal;
-  color: var(--text-secondary);
-  font-size: 0.85rem;
-  text-align: right;
-  margin-top: 1rem;
-  letter-spacing: 0.05em;
+.contact-lead a {
+  color: var(--text-primary);
+  overflow-wrap: anywhere;
 }
-
 
 /* --- Contact Form Styles --- */
 .contact-form {

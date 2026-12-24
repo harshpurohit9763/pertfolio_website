@@ -22,16 +22,9 @@ export const liveAppsData = [
     ],
   },
   {
-    title: 'SCHOOL MANAGEMENT',
-    links: [
-      { platform: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.natkhat.school_management_system&hl=en' },
-    ],
-  },
-  {
     title: 'E LEARNING (CloudyML)',
     links: [
       { platform: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.cloudyml.cloudymlapp' },
-      { platform: 'App Store', url: 'https://apps.apple.com/in/app/cloudyml-data-science-course/id6444130328' },
     ],
   },
   {

@@ -75,5 +75,18 @@
   font-weight: 500;
 }
 
+.experience-highlights {
+  list-style: disc;
+  margin-top: 0.75rem;
+  padding-left: 1.1rem;
+  max-width: 70ch;
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
+.experience-highlights li + li {
+  margin-top: 0.4rem;
+}
+
 /* No mobile breakpoint here on purpose — below 768px App.js renders the
    ExperienceMobile view instead (see src/components/mobile). */

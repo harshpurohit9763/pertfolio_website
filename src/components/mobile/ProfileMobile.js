@@ -1,8 +1,8 @@
 // src/components/mobile/ProfileMobile.js
 import React from 'react';
-import profileImage from '../../assets/profile.png';
+import profileImage from '../../assets/profile.webp';
 import styles from './ProfileMobile.module.css';
-import { BUILD_ITEMS } from '../../data/profile';
+import { BUILD_ITEMS, HERO_BIO } from '../../data/profile';
 import useTypewriter from '../../hooks/useTypewriter';
 
 function ProfileMobile() {
@@ -11,7 +11,7 @@ function ProfileMobile() {
   return (
     <div className={styles.hero}>
       <div className={styles.portraitFrame}>
-        <img src={profileImage} alt="Harsh Purohit" className={styles.portrait} />
+        <img src={profileImage} alt="Harsh Purohit" width="720" height="893" className={styles.portrait} />
       </div>
 
       <span className={styles.status}>
@@ -27,8 +27,7 @@ function ProfileMobile() {
       </h1>
 
       <p className={styles.bio}>
-        Associate Software Developer with experience in Flutter, Node.js, and GoLang,
-        specializing in building and deploying full-stack mobile and web solutions.
+        {HERO_BIO}
       </p>
     </div>
   );

@@ -36,7 +36,7 @@ function Projects() {
       <span className="section-eyebrow">Selected Work</span>
       <h2 className="section-title">My Projects</h2>
       <p className="section-subtitle">
-        A collection of my work, showcasing my skills in development and design.
+        Products I have designed and built, from mobile apps to the backends behind them.
       </p>
 
       <div
